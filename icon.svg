@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128">
+  <rect width="128" height="128" fill="#0a0015"/>
+  <rect x="20" y="30" width="88" height="68" rx="8" fill="#220033" stroke="#ff3366" stroke-width="4"/>
+  <text x="64" y="75" font-size="28" fill="#ffcc00" text-anchor="middle" font-family="Arial" font-weight="bold">7</text>
+</svg>
